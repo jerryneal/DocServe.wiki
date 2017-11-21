@@ -17,8 +17,7 @@ Falcon API, StackOverflow, python.org website, Redis server, python multithreadi
 
 5. What third-party libraries or other tools does the system use? How did you choose each library or framework you used?
 I chose the falcon API over using a simple HTTP server, another framework or another interpreter because research had found the combination of optimization of the api and the interpreter to process over 340,000 requests a second or put backwards, it takes 3 ultra-seconds of processing per request, which is not bad for latency for an API.
-
-I started off with the hope of using flask, a well known python API but upon doing research, realized it came with overhead over it’s generic functionality, it would be a bottleneck once we began scaling, as a result, i went with falcon. I also chose to use the redis-server for caching instead of a dictionary because it's a highly
+     I started off with the hope of using flask, a well known python API but upon doing research, realized it came with overhead over it’s generic functionality, it would be a bottleneck once we began scaling, as a result, i went with falcon. I also chose to use the redis-server for caching instead of a dictionary because it's a highly
 a distributed system that would make saving and retrieving of cached information easier in the event that this increased exponentially
 
 6. How long did you spend on this exercise? If you had unlimited more time to spend on this, how would you spend it and how would you prioritize each item?
