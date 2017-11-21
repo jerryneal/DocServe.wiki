@@ -1,6 +1,6 @@
 Answers to questions
 
-1 . How does your system work? (if not addressed in comments in source)
+1. How does your system work? (if not addressed in comments in source)
 The DocServeApi is a lightweight API implemented with the highly optimized framework - falcon API and running on a pypy python interpreter (python's known interpreter). 
 When the API is started, a redis server is also initialized to handle cache. Similarly, the new file is path is stored.
 The API goes ahead to not only cache the response for the requested line but also for the preceding lines because of historical nature of users requesting information that is either closely related or interlinked intermitently.
